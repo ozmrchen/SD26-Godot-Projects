@@ -1,0 +1,8 @@
+# Godot 4 editor cache
+.godot/
+
+# Exported builds
+builds/
+
+# macOS
+.DS_Store

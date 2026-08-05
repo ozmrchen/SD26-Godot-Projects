@@ -1,0 +1,11 @@
+# Godot import cache — regenerated the first time you open the project
+.godot/
+.import/
+
+# Exported builds — regenerate with Project ▸ Export, don't commit them
+builds/
+*.wasm
+*.pck
+
+# macOS
+.DS_Store

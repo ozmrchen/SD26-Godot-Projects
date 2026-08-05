@@ -1,0 +1,27 @@
+; Engine configuration file.
+; Connect the Go-Dots — reference project. Matches the lesson exactly.
+;
+; Compatibility renderer: the screenshot rig has no Vulkan, and these projects
+; are 2D only. Keep it in step with the lesson's Create New Project step.
+
+config_version=5
+
+[application]
+
+config/name="Photo Gallery"
+run/main_scene="res://grid.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+
+Shared="*res://shared.gd"
+
+[display]
+
+window/size/viewport_width=900
+window/size/viewport_height=700
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
